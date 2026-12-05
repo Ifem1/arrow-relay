@@ -1,0 +1,11 @@
+{
+  "deploy_tx": "3CE96CDFB3ED53937EA8FB98005F2EF8FA6C1B9744F0BC2516CA9AAABF9E072E",
+  "run_tx": "A566DA7EBA6220A9636F798BD08152782FB1E818B783AB7ACF9435A4F6BEBF2C",
+  "finish_tx": "A62C471A6CF6C5CF33B70E024AE6962562F22ABF99B4A72F8F01FE10C7FD34D3",
+  "trap_tx": "96D126E6CF8B2A3DE786F4CA52078BF53684A7C77F1F526D927D5B4331562F8E",
+  "chain_id": "onyx-1",
+  "realm": "https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2",
+  "run_proof": "https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2:a779d20a406c1ef40e23914a9b085e550927293673a9adc8306ff54777fda76d",
+  "trap_proof": "https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2:764ec300998d99edc39de0da6bd452a1fa021acf5053c88ee356a47e3ca1dbd0",
+  "rejected_before_broadcast": "tap is not part of an active run"
+}
