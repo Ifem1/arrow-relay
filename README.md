@@ -6,7 +6,7 @@ Arrow Relay is a browser puzzle for Gnome Tavern. Tap winding ribbons to pull th
 
 ## Play it
 
-**[Play Arrow Relay](https://arrow-relay.vercel.app/)** · [Onyx realm](https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2)
+**[Play Arrow Relay](https://arrow-relay.vercel.app/)** · [Watch the 43-second demo](https://arrow-relay.vercel.app/demo.mp4) · [Onyx realm](https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2)
 
 - **Browser game:** No installation. Pick light or dark. The game does not require a separate hosted backend.
 - **Save my run:** while a board is still active, share the link. It opens the same board and exact tap history, so the recipient inherits the same strikes and remaining ribbons. They can play without a wallet.
@@ -29,7 +29,7 @@ Guest links are not signed or proof of identity. Registering a new record uses a
 
 **Network:** Onyx, `onyx-1`. [Live realm](https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2) · [Verified rescue](https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2:a779d20a406c1ef40e23914a9b085e550927293673a9adc8306ff54777fda76d) · [Verified trap](https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2:764ec300998d99edc39de0da6bd452a1fa021acf5053c88ee356a47e3ca1dbd0).
 
-I published the Level 3 handoff with **10 ribbons left and two strikes used**. The network accepted the legal finish and published the validated trap. A transaction simulation rejected the forged continuation after strike four before broadcast.
+The Level 3 handoff was published with **10 ribbons left and two strikes used**. The network accepted the legal finish and published the validated trap. A transaction simulation rejected the forged continuation after strike four before broadcast.
 
 | Confirmed Onyx transaction | Hash |
 | --- | --- |
