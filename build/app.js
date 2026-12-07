@@ -111,17 +111,22 @@
    status(s.left+" "+(s.left===1?"ribbon":"ribbons")+" left.");
   };
   if(matchMedia("(prefers-reduced-motion: reduce)").matches){complete();return}
-  const path=g.querySelector(".trail"), token=epoch;
-  if(!path||!path.getTotalLength){complete();return}
-  busy=true;
-  const own=path.getTotalLength(),[x,y]=pts.at(-1),travel=state.board.n+2,all=own+travel;
-  path.setAttribute("d",rounded(pts)+" L"+[x+dx*travel,y+dy*travel].join(" "));
-  const start=performance.now();
+  const token=epoch, own=trail.getTotalLength(), [x,y]=pts.at(-1), edge=state.board.n-.26;
+  const toEdge=dx===1?edge-x:dx===-1?x+.74:dy===1?edge-y:y+.74;
+  // Extend past the clipped board so the tail leaves before the ribbon is removed.
+  const travel=toEdge+.5, distance=own+travel, duration=Math.min(760,Math.max(480,420+distance*26));
+  busy=true;g.classList.add("exiting");
+  trail.setAttribute("d",rounded(pts)+" L"+[x+dx*travel,y+dy*travel].join(" "));
+  trail.style.strokeDasharray=own+" "+(distance+1);
+  trail.style.strokeDashoffset="0";
+  let started;
   requestAnimationFrame(function animate(now){
    if(token!==epoch)return;
-   const pct=Math.min(1,(now-start)/270),len=(1-Math.pow(1-pct,3))*all,head=path.getPointAtLength(Math.min(all,own+len));
-   path.style.strokeDasharray="0 "+len+" "+own+" "+all;
-   tip.setAttribute("transform",tipTransform([head.x,head.y],dx,dy));
+   started??=now;
+   const pct=Math.min(1,(now-started)/duration),slide=distance*pct*pct*(3-2*pct);
+   trail.style.strokeDashoffset=String(-slide);
+   const front=Math.min(travel,slide);
+   tip.setAttribute("transform",tipTransform([x+dx*front,y+dy*front],dx,dy));
    if(pct<1)requestAnimationFrame(animate);else complete();
   });
  }
