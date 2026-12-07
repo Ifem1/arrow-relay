@@ -152,6 +152,10 @@
    $("sampleText").textContent="Open a saved run or trap already recorded on Onyx.";
    $("chainNote").textContent="Onyx testnet · Play without a wallet. Publishing new proofs requires a testnet signature.";
  }
- const code=location.hash.slice(1);
- try{if(code)load(parse(code));else start(0)}catch{start(0);status("That challenge link couldn’t be opened. Here’s the first level.")}
+ function openFromLocation(){
+  const code=location.hash.slice(1);
+  try{if(code)load(parse(code));else start(0)}catch{start(0);status("That challenge link couldn’t be opened. Here’s the first level.")}
+ }
+ window.addEventListener("hashchange",openFromLocation);
+ openFromLocation();
 })();
