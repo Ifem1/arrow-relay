@@ -6,11 +6,13 @@ Arrow Relay is a browser puzzle for Gnome Tavern. Tap winding ribbons to pull th
 
 ## Play it
 
+**[Play Arrow Relay](https://arrow-relay.vercel.app/)** · [Onyx realm](https://onyx.testnets.gno.land/r/g1m49ugde9us8wxnqvgy93z4u9xmew7f5708kvc9/arrow_relay_v2)
+
 - **Browser game:** No installation. Pick light or dark. The game does not require a separate hosted backend.
 - **Save my run:** while a board is still active, share the link. It opens the same board and exact tap history, so the recipient inherits the same strikes and remaining ribbons. They can play without a wallet.
 - **One Tile Trap:** after clearing a board, select one ribbon and turn its tip into an empty neighboring spot. The previous successful order must hit a blocker, and at least one clean solution must still exist. The friend's challenge uses a new board, not the sender's mid-run state.
 
-At an HTTPS deployment, a shared run opens on the same site. The preview may require sign-in if deployment protection is enabled.
+The public game and friend links work without a sign-in or wallet. Try **Open demo run** to start with ten ribbons and two strikes left.
 
 ## What actually runs on Gno
 
